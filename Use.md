@@ -1,10 +1,22 @@
-### 命令
+`clock add {hour} {minute} {name}` （在每周的今天 `{hour}:{minute}` 时添加闹钟 `{name}`）。
 
-`add {hour} {minute} {name}` （在每周的今天 `{hour}:{minute}` 时添加闹钟 `{name}`）。
+`clock delete {hour} {minute} {name}` （在每周的今天 `{hour}:{minute}` 时删除闹钟 `{name}`）。
 
-`delete {hour} {minute} {name}` （在每周的今天 `{hour}:{minute}` 时删除闹钟 `{name}`）。
+`clock change {hour} {minute} {name}` （在每周的今天 `{hour}:{minute}` 时编辑闹钟 `{name}`）。
 
-`change {hour} {minute} {name}` （在每周的今天 `{hour}:{minute}` 时编辑闹钟 `{name}`）。
+`clock list` （列出所有当天的闹钟）。
+
+`task add {process name}` （添加在启用 “anti-idle” 后自动终止的进程 `{process name}`）。
+
+`task delete {process name}` （删除在启用 “anti-idle” 后自动终止的进程 `{process name}`）。
+
+`task list` （列出所有启用 “anti-idle” 后自动终止的进程 `{process name}`）。
+
+`work add {name}` （添加当日计划任务 `{name}`）。
+
+`work done {name}` （完成当日计划任务 `{name}`）。
+
+`work list` （列出当日所有未完成的计划任务）。
 
 `help` （获取帮助）。
 
@@ -16,16 +28,16 @@
 
 `time` （获取当前系统时间）。
 
-`pi` （快速截屏并保存至用户的“图片”文件夹）。
-
-`mode {cmd-mode}` （切换命令行模式到 `{cmd-mode}` `cmd / bash`）。
+`pi` （快速截屏并保存至用户的 “图片” 文件夹）。
 
 `speedtest` （启动 GUI 界面的测速程序）。
 
+`trans {info}` （**从网络**中英翻译**不含空格的** `{info}`）。
+
 `anti-idle` （启用防摸鱼装置）。
 
-`trans {info}` （**从网络**中英翻译**在空格后的可使用双引号包含**的 `{info}`）。
+`update` （检查更新）。
 
-`update` （**在浏览器内**访问最新版本的发布页面）。
+`license` （输出 Web-Class-Helper 的开放源代码许可证）。
 
 `quit` （退出程序）。

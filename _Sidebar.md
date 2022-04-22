@@ -1,10 +1,14 @@
 ## Getting Started (开始)
 
-* [什么是 Web-Class-Helper](./Brief)
+* [Web-Class-Helper 简介](./Brief)
 
-* [安装 Web-Class-Helper](./Installation)
+* [Web-Class-Helper 安装](./Installation)
 
-* [使用 Web-Class-Helper](./Use)
+* [Web-Class-Helper 目录结构](./Directories)
+
+* [Web-Class-Helper 使用方法](./Use)
+
+* [Web-Class-Helper 说明](./Notices)
 
 ## Communication (交流)
 
