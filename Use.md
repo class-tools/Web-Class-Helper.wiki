@@ -1,3 +1,5 @@
+**我们强烈建议您对于所有的输入数据均使用窄字符而非宽字符，有几率会触发无法预知的异常！**
+
 `clock add {hour} {minute} {name}` （在每周的今天 `{hour}:{minute}` 时添加闹钟 `{name}`）。
 
 `clock delete {hour} {minute} {name}` （在每周的今天 `{hour}:{minute}` 时删除闹钟 `{name}`）。

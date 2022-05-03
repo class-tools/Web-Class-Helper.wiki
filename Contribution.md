@@ -1,6 +1,6 @@
 欢迎！
 
-您可在仔细阅读 [Web-Class-Helper 说明](./Notices) 后对项目源代码进行更改。
+您可在仔细阅读 [Web-Class-Helper 开发人员手册](./Notices) 后对项目源代码进行更改。
 
 若有任何疑问欢迎 [联系我们](./Contact)。
 

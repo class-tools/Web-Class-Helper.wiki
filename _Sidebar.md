@@ -8,7 +8,7 @@
 
 * [Web-Class-Helper 使用方法](./Use)
 
-* [Web-Class-Helper 说明](./Notices)
+* [Web-Class-Helper 开发人员手册](./Notices)
 
 ## Communication (交流)
 
