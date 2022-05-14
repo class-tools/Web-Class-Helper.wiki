@@ -1,8 +1,10 @@
 **此页面适合开发人员 / 贡献者阅读。**
 
-**本项目使用的开发环境为 Windows 11 Professional & TDM-GCC C++ 20 & Python 3.10，供参考。**
+**本项目使用的开发环境为 Windows 11 Professional & MSVC C++ Standard Latest & Python 3.10，供参考。**
 
 **以下部分内容可能会使用 C++ 20 非标准库及 Python 3.10 第三方库。**
+
+_由于 Python 3.9 及以上不再支持 Windows 7 及以下的操作系统，故本项目同理。_
 
 ### 命令主要算法逻辑
 
@@ -18,7 +20,7 @@
 
 #
 
-`ow` 通过把随机句子 API 提供的字符串通过 `URLDownloadToFile` 下载临时文件到本地读取后对源字符串进行 `UTF8ToANSI()` 转码后输出。
+`ow` 通过把随机句子 API 提供的字符串通过 `urlmon.dll` 中 `URLDownloadToFileA` 下载临时文件到本地读取后对源字符串进行 `UTF8ToANSI()` 转码后输出。
 
 #
 
@@ -30,7 +32,7 @@
 
 #
 
-`pi` 通过按键事件函数 `keybd_event()` 模拟按下 `Print Screen` 并使用 `WCH_RunSystem()` （**经特殊处理的**） 运行外部 Python 经编译二进制文件。
+`pi` 通过按键事件函数 `keybd_event()` 模拟按下 `Print Screen` 并使用 `system()` 运行外部 Python 经编译二进制文件。
 
 #
 
@@ -38,15 +40,11 @@
 
 #
 
-`update` 使用与 `ow` 同理的方法从团队官网获取最新版本号并与当前程序版本号进行比较，同时启用 `WCH_ProcessBar()` 子线程，若需更新则通过 `WCH_RunSystem()` （**经特殊处理的**） 使用默认浏览器打开最新 GitHub Release 页面。
+`update` 使用与 `ow` 同理的方法从团队官网获取最新版本号并与当前程序版本号进行比较，同时启用 `WCH_ProcessBar()` 子线程，若需更新则通过 `system()` 使用默认浏览器打开最新 GitHub Release 页面。
 
 ### 项目特有主要函数
 
 `WCH_GetTime()` 通过对源 `time()` 返回的结构体进行特殊处理最终得到准确当前区域的系统时间。
-
-#
-
-`WCH_RunSystem()` 通过把源 `system()` 命令的输出重定向到临时文件从而避免控制台的部分编码错误。
 
 #
 

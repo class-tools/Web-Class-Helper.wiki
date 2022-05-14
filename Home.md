@@ -2,4 +2,4 @@
 
 这个 Wiki 仅支持一个语言：zh-Hans。
 
-**Wiki 版本 `1.1.2-alpha.8`**
+**Wiki 版本 `2.0.0-beta.4`**
