@@ -50,13 +50,17 @@ _由于 Python 3.9 及以上不再支持 Windows 7 及以下的操作系统，�
 
 `WCH_ProcessBar()` 一般在子线程中使用，用于重复调用 `WCH_PrintProcessBar()` 在终端不断输出活动的进度条（实现方法为模仿 Backspace `\b` 删除字符并重新输出新的进度条）。
 
+#
+
+`WCH_spilt()` 用于对在命令提示符后输入的字符串进行分割，返回 `vector <string>`，以便各命令对输入命令进行判断和读取（同时也有效的规避了部分直接使用 `cin` 造成的许多非期望的行为）。
+
 ### 外部 Python 经编译二进制文件
 
 `img.exe` 把剪贴板内容中的图片保存到用户的 “图片” 文件夹中（通过对注册表进行访问以获取用户名）。
 
 #
 
-`speedtest.exe` 创建 Tkinter GUI 窗口并添加监听当前网络下行数据量的 `label`（隔 1 秒刷新一次）。
+`speedtest.exe` 创建 Python Tkinter GUI 窗口并添加监听当前网络下行数据量的 `label`（隔 1 秒刷新一次）。
 
 #
 

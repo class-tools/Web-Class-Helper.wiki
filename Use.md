@@ -48,6 +48,6 @@
 
 `wiki` （跳转到 Wiki 页面 **需网络**）。
 
-`license` （输出 Web-Class-Helper 的开放源代码许可证）。
+`license` （输出 Web Class Helper 的开放源代码 MIT 许可证）。
 
 `quit` （退出程序）。
