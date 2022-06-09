@@ -1,10 +1,8 @@
-**我们强烈建议您对于所有的输入数据均使用窄字符而非宽字符，有几率会触发无法预知的异常！**
+**以下命令的参数若可为字符串则可输入宽字符，我们已经对宽字符做了较为全面的支持。**
 
 `clock add {hour} {minute} {name}` （在每周的今天 `{hour}:{minute}` 时添加闹钟 `{name}`）。
 
 `clock delete {hour} {minute} {name}` （在每周的今天 `{hour}:{minute}` 时删除闹钟 `{name}`）。
-
-`clock change {hour} {minute} {name}` （在每周的今天 `{hour}:{minute}` 时编辑闹钟 `{name}`）。
 
 `clock list` （列出所有当天的闹钟）。
 
@@ -50,4 +48,6 @@
 
 `license` （输出 Web Class Helper 的开放源代码 MIT 许可证）。
 
-`quit` （退出程序）。
+`save` （保存更改的数据）。
+
+`quit` （不保存更改退出程序）。
