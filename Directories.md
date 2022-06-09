@@ -19,25 +19,26 @@
 ```
 Web-Class-Helper
 - settings.json
-- - help
+- resources/
+- - help/
 - - - anti-idle.dat
 - - - clock.dat
 - - - .
 - - - .
 - - - .
-- - website
+- - website/
 - - - releases.url
 - - - wiki.url
 - - - .
 - - - .
 - - - .
-- data
+- data/
 - - Sunday.json
 - - Monday.json
 - - .
 - - .
 - - .
-- logs
+- logs/
 - - 11451419198100.log
 - - .
 - - .
