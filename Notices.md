@@ -2,7 +2,7 @@
 
 **本项目使用的开发环境为 Windows 11 Professional & MSVC C++ Standard Latest & Python 3.10.4，供参考。**
 
-**以下部分内容可能会使用 C++ 20 非标准库及 Python 3.10.4 第三方库。**
+**以下部分内容可能会使用 C++ 20 非标准库和 MSVC 非正式版库及 Python 3.10.4 第三方库。**
 
 _由于 Python 3.9 及以上不再支持 Windows 7 及以下的操作系统，故本项目同理。_
 
@@ -16,7 +16,11 @@ _由于 Python 3.9 及以上不再支持 Windows 7 及以下的操作系统，�
 
 #
 
-`task` 及 `work` 主命令下的所有子命令的操作均由 C++ 标准 STL 容器 `set <wstring>` 实现。
+`task` 主命令下的所有子命令的操作均由 C++ 标准 STL 容器 `set <wstring>` 实现。
+
+#
+
+`work` 主命令下的所有子命令的操作均由 C++ 标准 STL 容器 `set <pair <wstring, wstring>>` 实现。
 
 #
 

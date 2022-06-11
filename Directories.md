@@ -2,7 +2,7 @@
 
 `resources` 文件夹下的所有子文件夹及其下的文件。
 
-`help` 子文件夹下用于存放程序运行时 `help {command}` 命令所需的资源文件。
+`help` 子文件夹下用于存放程序运行时 `help [command]` 命令所需的资源文件。
 
 `website` 子文件夹下用于存放程序运行时可能需要跳转到网页的快捷方式。
 
@@ -33,13 +33,16 @@ Web-Class-Helper
 - - - .
 - - - .
 - data/
+- - clock.json
+- - task.json
+- - work.json
 - - Sunday.json
 - - Monday.json
 - - .
 - - .
 - - .
 - logs/
-- - 11451419198100.log
+- - 20220101000000.log
 - - .
 - - .
 - - .
