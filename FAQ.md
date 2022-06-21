@@ -1,4 +1,4 @@
-Q: 为什么 `ow`, `trans`, `update`, `anti-idle` 等命令无任何输出？
+Q: 为什么 `ow`, `trans`, `update`, `anti-idle`, `fate` 等命令无任何输出？
 
 A: 可能是由于是程序的权限不足以在安装目录创建临时文件，可通过修改权限设置修复（建议设置 `Everyone` 为 `完全控制`）。
 

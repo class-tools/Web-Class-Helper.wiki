@@ -1,8 +1,8 @@
 **此页面适合开发人员 / 贡献者阅读。**
 
-**本项目使用的开发环境为 Windows 11 Professional & MSVC C++ Standard Latest & Python 3.10.4，供参考。**
+**本项目使用的开发环境为 Windows 11 Professional & MSVC C++ Standard Latest & Python 3.10.5，供参考。**
 
-**以下部分内容可能会使用 C++ 20 非标准库和 MSVC 非正式版库及 Python 3.10.4 第三方库。**
+**以下部分内容可能会使用 C++ 20 非标准库和 MSVC 非正式版库及 Python 3.10.5 第三方库。**
 
 _由于 Python 3.9 及以上不再支持 Windows 7 及以下的操作系统，故本项目同理。_
 
@@ -28,7 +28,15 @@ _由于 Python 3.9 及以上不再支持 Windows 7 及以下的操作系统，�
 
 #
 
-`hide` 及 `Ctrl + Down` 快捷键通过程序初始化时 `GetForegroundWindow()` 获取的控制台窗口句柄使用 `ShowWindow()` 进行操作。
+`trans` 通过调用 Youdao API 并获取 Json 字符串结果输出（具体同上）。
+
+#
+
+`fate` 通过调用 API 并获取 Json 字符串结果输出（同上）。
+
+#
+
+`hide` 通过程序初始化时 `GetForegroundWindow()` 获取的控制台窗口句柄使用 `ShowWindow()` 进行操作。
 
 #
 
@@ -46,6 +54,14 @@ _由于 Python 3.9 及以上不再支持 Windows 7 及以下的操作系统，�
 
 `update` 使用与 `ow` 同理的方法从团队官网获取最新版本号并与当前程序版本号进行比较，同时启用 `WCH_ProcessBar()` 子线程，若需更新则通过 `_wsystem()` 使用默认浏览器打开最新 GitHub Release 页面。
 
+### 其他 Windows API 相关操作
+
+任务栏图标状态显示使用 `ATL::CComPtr <ITaskbarList3>` 类型 COM 对象进行操作（如 `SetProgressState` 和 `SetProgressValue`）。
+
+#
+
+托盘图标及其弹出菜单使用 `HWND` （`CreateWindowEx()` 创建的菜单句柄）、`HMENU`、`NOTIFYICONDATA` 控制它及程序消息系统。
+
 ### 项目特有主要函数
 
 `WCH_GetTime()` 通过对源 `time()` 返回的结构体进行特殊处理最终得到准确当前区域的系统时间。
@@ -56,7 +72,7 @@ _由于 Python 3.9 及以上不再支持 Windows 7 及以下的操作系统，�
 
 #
 
-`WCH_spilt()` 用于对在命令提示符后输入的字符串进行分割，返回 `vector <wstring>`，以便各命令对输入命令进行判断和读取（同时也有效的规避了部分直接使用 `cin` 造成的许多非期望的行为）。
+`WCH_spilt()` 用于对在命令提示符后输入的字符串进行分割，返回 `vector <wstring>`，以便各命令对输入命令进行判断和读取（同时也有效的规避了部分直接使用 `wcin` 造成的许多非期望的行为）。
 
 ### 外部 Python 经编译二进制文件
 
