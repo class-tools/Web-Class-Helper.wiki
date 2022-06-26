@@ -1,18 +1,16 @@
 **此页面适合开发人员 / 贡献者阅读。**
 
-**本项目使用的开发环境为 Windows 11 Professional & MSVC C++ Standard Latest & Python 3.10.5，供参考。**
+**本项目使用的开发环境为 Windows 11 Professional & MSVC C++ Standard Latest，供参考。**
 
-**以下部分内容可能会使用 C++ 20 非标准库和 MSVC 非正式版库及 Python 3.10.5 第三方库。**
-
-_由于 Python 3.9 及以上不再支持 Windows 7 及以下的操作系统，故本项目同理。_
+**以下部分内容可能会使用 C++ 20 非标准库和 MSVC 非正式版库。**
 
 ### 命令主要算法逻辑
 
 **此处仅列举较容易产生错误的命令。**
 
-`clock` 主命令下的所有子命令的操作均由 C++ 标准 STL 容器 `multimap <int, pair <int, wstring>>` 实现。
+`clock` 主命令下的所有子命令的操作均由 C++ 标准 STL 容器 `set <tuple <int, int, wstring>>` 实现。
 
-说明 / 提示：仅允许修改非键值的 `mulitmap.second.second` （`wstring`）。
+通过 `get <int> (set <tuple <int, int, wstring>>)` 获取某一元素的值。
 
 #
 
@@ -73,7 +71,3 @@ _由于 Python 3.9 及以上不再支持 Windows 7 及以下的操作系统，�
 #
 
 `WCH_spilt()` 用于对在命令提示符后输入的字符串进行分割，返回 `vector <wstring>`，以便各命令对输入命令进行判断和读取（同时也有效的规避了部分直接使用 `wcin` 造成的许多非期望的行为）。
-
-### 外部 Python 经编译二进制文件
-
-`speedtest.exe` 创建 Python Tkinter GUI 窗口并添加监听当前网络下行数据量的 `label`（隔 1 秒刷新一次）。
