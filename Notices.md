@@ -8,17 +8,17 @@
 
 **此处仅列举较容易产生错误的命令。**
 
-`clock` 主命令下的所有子命令的操作均由 C++ 标准 STL 容器 `set <tuple <int, int, wstring>>` 实现。
+`clock` 主命令下的所有子命令的操作均由 C++ 标准 STL 容器 `set<tuple<int, int, wstring>>` 实现。
 
-通过 `get <int> (set <tuple <int, int, wstring>>)` 获取某一元素的值。
-
-#
-
-`task` 主命令下的所有子命令的操作均由 C++ 标准 STL 容器 `set <wstring>` 实现。
+通过 `get<int>(set<tuple<int, int, wstring>>)` 获取某一元素的值。
 
 #
 
-`work` 主命令下的所有子命令的操作均由 C++ 标准 STL 容器 `set <pair <wstring, wstring>>` 实现。
+`task` 主命令下的所有子命令的操作均由 C++ 标准 STL 容器 `set<wstring>` 实现。
+
+#
+
+`work` 主命令下的所有子命令的操作均由 C++ 标准 STL 容器 `set<pair<wstring, wstring>>` 实现。
 
 #
 
@@ -54,7 +54,7 @@
 
 ### 其他 Windows API 相关操作
 
-任务栏图标状态显示使用 `ATL::CComPtr <ITaskbarList3>` 类型 COM 对象进行操作（如 `SetProgressState` 和 `SetProgressValue`）。
+任务栏图标状态显示使用 `ATL::CComPtr<ITaskbarList3>` 类型 COM 对象进行操作（如 `SetProgressState` 和 `SetProgressValue`）。
 
 #
 
@@ -70,4 +70,4 @@
 
 #
 
-`WCH_spilt()` 用于对在命令提示符后输入的字符串进行分割，返回 `vector <wstring>`，以便各命令对输入命令进行判断和读取（同时也有效的规避了部分直接使用 `wcin` 造成的许多非期望的行为）。
+`WCH_spilt()` 用于对在命令提示符后输入的字符串进行分割，返回 `vector<wstring>`，以便各命令对输入命令进行判断和读取（同时也有效的规避了部分直接使用 `wcin` 造成的许多非期望的行为）。

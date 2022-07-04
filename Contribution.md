@@ -8,4 +8,6 @@
 
 **提交需使用我们的 [提交格式](https://github.com/class-tools/CTGitCommitMsgStd)。**
 
+**代码风格需遵循项目根目录下的 `.clang-format` 文件中的 Clang Format 设置，可通过启用相关 GitHub Action 检查。**
+
 在进行修改之后，你可以创建一个 Pull Request 来对本项目贡献。
