@@ -1,5 +1,5 @@
-欢迎来到 Web-Class-Helper 的 Wiki！
+欢迎来到 Web Class Helper 的 Wiki！
 
-这个 Wiki 仅支持一个语言：zh-Hans。
+这个 Wiki 仅支持一个语言：zh-CN。
 
-**Wiki 版本 `2.0.1`**
+**Wiki 版本 `2.1.0-rc.1`**

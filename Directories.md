@@ -17,27 +17,17 @@
 ### 目录结构
 
 ```
-Web-Class-Helper
+WCH
 - settings.json
 - resources/
-- - help/
-- - - anti-idle.dat
-- - - clock.dat
-- - - .
-- - - .
-- - - .
-- - website/
-- - - releases.url
-- - - wiki.url
-- - - .
-- - - .
-- - - .
+- - help.json
+- - .
+- - .
+- - .
 - data/
 - - clock.json
 - - task.json
 - - work.json
-- - Sunday.json
-- - Monday.json
 - - .
 - - .
 - - .
@@ -46,4 +36,7 @@ Web-Class-Helper
 - - .
 - - .
 - - .
+- .
+- .
+- .
 ```

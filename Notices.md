@@ -1,6 +1,6 @@
 **此页面适合开发人员 / 贡献者阅读。**
 
-**本项目使用的开发环境为 Windows 11 Professional & MSVC C++ Standard Latest，供参考。**
+**本项目使用的开发环境为 Windows 11 Professional Preview Beta & MSVC C++ Standard Latest，供参考。**
 
 **以下部分内容可能会使用 C++ 20 非标准库和 MSVC 非正式版库。**
 
@@ -8,9 +8,9 @@
 
 **此处仅列举较容易产生错误的命令。**
 
-`clock` 主命令下的所有子命令的操作均由 C++ 标准 STL 容器 `set<tuple<int, int, wstring>>` 实现。
+`clock` 主命令下的所有子命令的操作均由 C++ 标准 STL 容器 `set<tuple<int32_t, int32_t, wstring>>` 实现。
 
-通过 `get<int>(set<tuple<int, int, wstring>>)` 获取某一元素的值。
+通过 `get<int32_t>(set<tuple<int32_t, int32_t, wstring>>)` 获取某一元素的值。
 
 #
 
@@ -42,7 +42,7 @@
 
 #
 
-`pi` 通过按键事件函数 `keybd_event()` 模拟按下 `Print Screen` 并使用 GDI+ 库进行屏幕截图并保存至 JPG 文件。
+`pi` 通过按键事件函数 `keybd_event()` 模拟按下 `Print32_t Screen` 并使用 GDI+ 库进行屏幕截图并保存至 JPG 文件。
 
 #
 
@@ -50,7 +50,11 @@
 
 #
 
-`update` 使用与 `ow` 同理的方法从团队官网获取最新版本号并与当前程序版本号进行比较，同时启用 `WCH_ProcessBar()` 子线程，若需更新则通过 `_wsystem()` 使用默认浏览器打开最新 GitHub Release 页面。
+`update` 使用与 `ow` 同理的方法从团队官网获取最新正式版本号并与当前程序版本号进行比较，同时启用 `WCH_ProcessBar()` 子线程，若需更新则通过 `_wsystem()` 使用默认浏览器打开最新正式版本 GitHub Release 页面。
+
+#
+
+`config` 使用 JsonCpp 读取 `settings.json`，并执行相关操作，若文件损坏则按照默认配置重新生成（**不提示**）。
 
 ### 其他 Windows API 相关操作
 
@@ -66,7 +70,7 @@
 
 #
 
-`WCH_ProcessBar()` 一般在子线程中使用，用于重复调用 `WCH_PrintProcessBar()` 在终端不断输出活动的进度条（实现方法为模仿 Backspace `\b` 删除字符并重新输出新的进度条）。
+`WCH_ProcessBar()` 一般在子线程中使用，用于重复调用 `WCH_Print32_tProcessBar()` 在终端不断输出活动的进度条（实现方法为模仿 Backspace `\b` 删除字符并重新输出新的进度条）。
 
 #
 
