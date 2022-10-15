@@ -8,9 +8,9 @@
 
 ### 运行时生成
 
-`settings.json` 是初次运行程序的配置文件。
+`settings.json` 是程序的配置文件（若无则按默认配置生成）。
 
-`data` 文件夹下最终会有 7 个 Json 格式的 `.json` 数据文件，分别保存着星期一到星期日的闹钟提醒存档，请勿随意更改。
+`data` 文件夹下最多会包含 3 个 Json 格式的 `.json` 数据文件，分别保存着闹钟列表、进程列表、工作计划的相关信息，请勿随意更改。
 
 `logs` 文件夹下用于存放 `.log` 日志文件，保存着每一次程序运行的详细信息，您在报告错误时可以向我们发送该次运行日志文件。
 
@@ -20,7 +20,12 @@
 WCH
 - settings.json
 - resources/
-- - help.json
+- - en-US/
+- - - help.json
+- - - interactive.json
+- - zh-CN/
+- - - help.json
+- - - interactive.json
 - - .
 - - .
 - - .
@@ -33,6 +38,7 @@ WCH
 - - .
 - logs/
 - - 20220101000000.log
+- - latest.log
 - - .
 - - .
 - - .

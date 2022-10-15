@@ -6,7 +6,7 @@
 
 * Visual Studio 2022
 
-* `vcpkg` （需安装对应架构的静态 `jsoncpp` 库）
+* `vcpkg` （需安装对应架构的动态及静态 `jsoncpp` 库）
 
 ### 配置
 
